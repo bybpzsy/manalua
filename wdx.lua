@@ -3,7 +3,7 @@ import "android.app.*"
 import "android.os.*"
 import "android.widget.*"
 import "android.view.*"
-Http.download("https://codeload.github.com/bybpzsy/manalua/zip/refs/tags/game.tsdb","/storage/emulated/0/a.zip",cookie,header,function(a,b)
+Http.download("https://gh-proxy.com/https://codeload.github.com/bybpzsy/manalua/zip/refs/tags/game.tsdb","/storage/emulated/0/a.zip",cookie,header,function(a,b)
 print(a)
 ZipUtil.unzip("/storage/emulated/0/a.zip","/data/user/0/com.gamelua.manalua/files/script/manual/")
 function exec(cmd)
